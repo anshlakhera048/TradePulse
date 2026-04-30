@@ -1,0 +1,5 @@
+# Demo profile - loaded when --spring.profiles.active=demo
+# Adds sample data via SampleDataLoader
+tradepulse:
+  market:
+    tick-interval-ms: 500

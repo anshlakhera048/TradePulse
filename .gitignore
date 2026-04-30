@@ -1,0 +1,33 @@
+# Backend
+backend/target/
+*.class
+*.jar
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+
+# E2E / Load tests
+e2e/node_modules/
+e2e/test-results/
+loadtest/node_modules/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+*.env.local
+
+# Logs & crash dumps
+*.log
+hs_err_pid*
+replay_pid*

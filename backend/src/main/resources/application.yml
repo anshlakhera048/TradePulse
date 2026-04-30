@@ -1,0 +1,55 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: tradepulse
+  datasource:
+    url: jdbc:h2:mem:tradepulse;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=FALSE
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+    properties:
+      hibernate:
+        format_sql: true
+        dialect: org.hibernate.dialect.H2Dialect
+
+# Production PostgreSQL config (uncomment for production)
+#  datasource:
+#    url: jdbc:postgresql://localhost:5432/tradepulse
+#    driver-class-name: org.postgresql.Driver
+#    username: tradepulse
+#    password: ${DB_PASSWORD}
+#  jpa:
+#    hibernate:
+#      ddl-auto: validate
+#    properties:
+#      hibernate:
+#        dialect: org.hibernate.dialect.PostgreSQLDialect
+
+tradepulse:
+  market:
+    symbols: AAPL,TSLA,GOOGL,MSFT,AMZN,BTCUSD,ETHUSD,NVDA,META,NFLX
+    tick-interval-ms: 200
+    initial-prices:
+      AAPL: 175.50
+      TSLA: 245.80
+      GOOGL: 141.20
+      MSFT: 415.60
+      AMZN: 178.90
+      BTCUSD: 67500.00
+      ETHUSD: 3450.00
+      NVDA: 880.50
+      META: 505.30
+      NFLX: 625.40
+  matching:
+    batch-size: 100
+    processing-interval-ms: 50
